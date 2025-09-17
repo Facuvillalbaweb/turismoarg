@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paquetes de Viaje - TurismoArg</title>
+    <link rel="stylesheet" href="paquetes.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="nav-logo">TurismoArg</a>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link" target="_blank">Inicio</a></li>
+                    <li class="nav-item"><a href="destinos-internacionales.html" class="nav-link" target="_blank">Destinos Internacionales</a></li>
+                    <li class="nav-item"><a href="destinos-argentina.html" class="nav-link" target="_blank">Destinos Argentina</a></li>
+                    <li class="nav-item"><a href="index.html#porque-elegirnos" class="nav-link" target="_blank">¿Por Qué Elegirnos?</a></li>
+                    <li class="nav-item"><a href="index.html#blog" class="nav-link" target="_blank">Blog</a></li>
+                    <li class="nav-item"><a href="index.html#faq" class="nav-link" target="_blank">FAQ</a></li>
+                    <li class="nav-item"><a href="index.html#contacto" class="nav-link" target="_blank">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="paquete-hero" class="paquete-hero">
+            <div class="container">
+                <h1 id="destino-titulo"></h1>
+                <p>Elige el paquete perfecto para tu próxima aventura</p>
+            </div>
+        </section>
+
+        <section class="paquetes-container">
+            <div class="container">
+                <div id="paquetes-grid" class="paquetes-grid">
+                    <!-- Los paquetes se cargarán aquí dinámicamente -->
+                </div>
+            </div>
+        </section>
+
+        <section id="reserva" class="contact">
+            <div class="container">
+                <h2 class="section-title">Reserva tu Viaje</h2>
+                <form id="reserva-form" class="contact-form">
+                    <input type="text" name="nombre" placeholder="Nombre completo" required>
+                    <input type="email" name="email" placeholder="Email" required>
+                    <input type="tel" name="telefono" placeholder="Teléfono">
+                    <input type="number" name="personas" placeholder="Cantidad de personas" min="1" required>
+                    <input type="date" name="fecha_inicio" required>
+                    <select name="paquete" id="paquete-select" required>
+                        <option value="">Selecciona un paquete</option>
+                    </select>
+                    <textarea name="mensaje" placeholder="Mensaje adicional" rows="5"></textarea>
+                    <button type="submit" class="btn btn-primary">Confirmar Reserva</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                 <div class="footer-section">
+                    <h3>TurismoArg</h3>
+                    <p>Tu agencia de confianza para descubrir destinos increíbles en países limítrofes y la Patagonia Argentina.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="destinos-internacionales.html">Destinos Internacionales</a></li>
+                        <li><a href="destinos-argentina.html">Destinos Argentina</a></li>
+                        <li><a href="index.html#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Síguenos</h3>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TurismoArg. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="paquetes.js"></script>
+</body>
+</html>

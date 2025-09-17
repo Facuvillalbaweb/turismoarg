@@ -1,0 +1,115 @@
+@import url('styles.css');
+
+.paquete-hero {
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    margin-top: 70px;
+}
+
+.paquete-hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.paquetes-container {
+    padding: 5rem 0;
+}
+
+.paquetes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.paquete-card {
+    background-color: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.paquete-card:hover {
+    transform: translateY(-10px);
+}
+
+.paquete-card-header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.paquete-card-header h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.paquete-card-body {
+    padding: 2rem;
+}
+
+.paquete-card .precio {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.paquete-card .precio span {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--gray);
+}
+
+.paquete-card ul {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+.paquete-card li {
+    margin-bottom: 1rem;
+    color: var(--gray);
+    display: flex;
+    align-items: center;
+}
+
+.paquete-card li::before {
+    content: '✔';
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+    margin-right: 10px;
+}
+
+.contact-form select,
+.contact-form input[type="date"] {
+    padding: 12px 15px;
+    border: 1px solid var(--light-gray);
+    border-radius: 5px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+    background-color: white;
+    color: var(--dark-color);
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+.btn.selected-package {
+    background-color: var(--gray);
+    cursor: default;
+    transform: translateY(0);
+    box-shadow: none;
+}
